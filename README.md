@@ -302,7 +302,21 @@ CNN-based computer vision model that classifies flower images into five distinct
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=harini281&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=6" width="100%" alt="Harini's GitHub Trophies"/>
+<a href="https://github.com/harini281?tab=achievements">
+  <img src="https://img.shields.io/badge/PROFILE_ACHIEVEMENTS-View_on_GitHub-8957e5?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub achievements"/>
+</a>
+<a href="https://github.com/harini281?tab=repositories">
+  <img src="https://img.shields.io/badge/REPOSITORIES-Explore_Projects-238636?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/harini281">
+  <img src="https://img.shields.io/github/followers/harini281?label=FOLLOWERS&style=for-the-badge&color=238636" alt="GitHub followers"/>
+</a>
+<a href="https://github.com/harini281?tab=repositories">
+  <img src="https://img.shields.io/badge/OPEN_SOURCE-Building_in_Public-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Building in public"/>
+</a>
 
 </div>
 
@@ -312,24 +326,14 @@ CNN-based computer vision model that classifies flower images into five distinct
 
 <div align="center">
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/harini281/harini281/output/github-contribution-grid-snake-dark.svg">
-
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/harini281/harini281/output/github-contribution-grid-snake.svg">
-
-  <img
-    alt="Harini's GitHub contribution snake animation"
-    src="https://raw.githubusercontent.com/harini281/harini281/output/github-contribution-grid-snake.svg"
-    width="100%">
-</picture>
+<img
+  src="https://raw.githubusercontent.com/harini281/harini281/output/github-contribution-grid-snake-dark.svg"
+  alt="Green GitHub contribution snake on dark tiles"
+  width="100%"/>
 
 <br/>
 
-*Watching my contributions grow, one commit at a time!*
+*Green snake. Dark tiles. Every contribution counts.*
 
 </div>
 
