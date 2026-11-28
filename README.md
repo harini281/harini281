@@ -19,7 +19,6 @@
 
 <br/><br/>
 
-<!-- Profile views counter -->
 <img src="https://komarev.com/ghpvc/?username=harini281&label=PROFILE%20VIEWS&color=7c3aed&style=for-the-badge" alt="Profile views"/>
 
 <img src="https://img.shields.io/github/followers/harini281?label=Followers&style=for-the-badge&color=2563eb" alt="GitHub followers"/>
@@ -294,6 +293,24 @@ CNN-based computer vision model that classifies flower images into five distinct
 <br/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harini281&theme=tokyonight" alt="GitHub profile summary"/>
+
+</div>
+
+<br/>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harini281/harini281/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harini281/harini281/output/github-contribution-grid-snake.svg">
+  <img alt="Harini's GitHub contribution snake animation" src="https://raw.githubusercontent.com/harini281/harini281/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+<br/>
+
+*Watching my contributions grow, one commit at a time!*
 
 </div>
 
