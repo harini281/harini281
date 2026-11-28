@@ -303,20 +303,24 @@ CNN-based computer vision model that classifies flower images into five distinct
 <div align="center">
 
 <a href="https://github.com/harini281?tab=achievements">
-  <img src="https://img.shields.io/badge/PROFILE_ACHIEVEMENTS-View_on_GitHub-8957e5?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub achievements"/>
+  <img src="https://img.shields.io/badge/🎯_YOLO-Earned-8957e5?style=for-the-badge" alt="YOLO achievement"/>
 </a>
-<a href="https://github.com/harini281?tab=repositories">
-  <img src="https://img.shields.io/badge/REPOSITORIES-Explore_Projects-238636?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+<a href="https://github.com/harini281?tab=achievements">
+  <img src="https://img.shields.io/badge/⚡_Quickdraw-Earned-e3a008?style=for-the-badge" alt="Quickdraw achievement"/>
+</a>
+<a href="https://github.com/harini281?tab=achievements">
+  <img src="https://img.shields.io/badge/🦈_Pull_Shark-x2-ef8f6b?style=for-the-badge" alt="Pull Shark achievement, earned twice"/>
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/harini281">
-  <img src="https://img.shields.io/github/followers/harini281?label=FOLLOWERS&style=for-the-badge&color=238636" alt="GitHub followers"/>
+<a href="https://github.com/harini281?tab=achievements">
+  <img src="https://img.shields.io/badge/VIEW_ALL_EARNED_ACHIEVEMENTS-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View all earned GitHub achievements"/>
 </a>
-<a href="https://github.com/harini281?tab=repositories">
-  <img src="https://img.shields.io/badge/OPEN_SOURCE-Building_in_Public-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Building in public"/>
-</a>
+
+<br/>
+
+<sub>My earned GitHub achievements: YOLO · Quickdraw · Pull Shark ×2</sub>
 
 </div>
 
