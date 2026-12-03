@@ -220,27 +220,13 @@ Computer-vision project using a CNN to classify flower images into five categori
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/harini281/harini281/main/assets/learning-credentials.svg" width="100%" alt="Learning and credentials visual banner"/>
+<img src="https://raw.githubusercontent.com/harini281/harini281/main/assets/learning-credentials.svg" width="100%" alt="10 learning entries — courses and workshops listed on LinkedIn"/>
 
-</div>
-
-The following courses and learning credentials are listed on my LinkedIn profile. This section reflects the credentials currently visible there; it does not imply additional qualifications.
-
-<table>
-<tr><th>Credential</th><th>Issuer</th><th>Listed date</th></tr>
-<tr><td>Analyze Images</td><td>Microsoft</td><td>December 2025</td></tr>
-<tr><td>Generative AI</td><td>LinkedIn</td><td>December 2025</td></tr>
-<tr><td>Get Started with Machine Learning in Azure</td><td>Microsoft</td><td>December 2025</td></tr>
-<tr><td>Introduction to AI Concepts</td><td>Microsoft</td><td>December 2025</td></tr>
-<tr><td>Introduction to Generative AI and Agents</td><td>Microsoft</td><td>December 2025</td></tr>
-<tr><td>Introduction to Machine Learning Concepts</td><td>Microsoft</td><td>December 2025</td></tr>
-<tr><td>Introduction to Microsoft 365 Copilot</td><td>Microsoft</td><td>December 2025</td></tr>
-<tr><td>Perform Basic Administrative Tasks for Microsoft 365 Copilot</td><td>Microsoft</td><td>December 2025</td></tr>
-<tr><td>Introduction to Google Admin Console</td><td>Exceed LMS</td><td>November 2025</td></tr>
-<tr><td>DevOps Workshop Organized by SESC</td><td>SESC</td><td>October 2025</td></tr>
-</table>
+**10 learning entries** · Courses and workshops listed on my LinkedIn profile.
 
 [View my LinkedIn profile and credentials →](https://www.linkedin.com/in/ravichandran-harini-601858354/)
+
+</div>
 
 ---
 
