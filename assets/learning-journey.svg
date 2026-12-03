@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Learning journey — Harini R.</title><desc id="desc">A visual map of current learning interests across machine learning, deep learning, agentic AI, RAG, data analytics and API development.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11152A"/><stop offset="1" stop-color="#071D25"/></linearGradient><linearGradient id="stroke"><stop stop-color="#39D7C2"/><stop offset="1" stop-color="#A997FF"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#B9A8FF" opacity=".24"/></pattern></defs>
+<rect width="1200" height="390" rx="22" fill="url(#bg)"/><rect width="1200" height="390" rx="22" fill="url(#dots)"/>
+<text x="55" y="62" fill="#F3F1EA" font-family="Inter,Arial" font-size="31" font-weight="800">LEARNING IN MOTION</text><text x="58" y="91" fill="#8EE7DA" font-family="monospace" font-size="12" letter-spacing="3">AREAS I AM ACTIVELY EXPLORING</text>
+<path d="M110 205H1090" stroke="url(#stroke)" stroke-width="3" stroke-linecap="round"/>
+<g font-family="Inter,Arial" text-anchor="middle">
+ <g><circle cx="130" cy="205" r="29" fill="#17253A" stroke="#43D8C5" stroke-width="3"/><circle cx="130" cy="205" r="8" fill="#43D8C5"/><text x="130" y="270" fill="#F3F1EA" font-size="16" font-weight="700">Machine Learning</text><text x="130" y="294" fill="#9CB5C1" font-size="12">Models & evaluation</text></g>
+ <g><circle cx="318" cy="205" r="29" fill="#17253A" stroke="#43D8C5" stroke-width="3"/><circle cx="318" cy="205" r="8" fill="#43D8C5"/><text x="318" y="145" fill="#F3F1EA" font-size="16" font-weight="700">Deep Learning</text><text x="318" y="122" fill="#9CB5C1" font-size="12">Neural networks</text></g>
+ <g><circle cx="506" cy="205" r="29" fill="#17253A" stroke="#A997FF" stroke-width="3"/><circle cx="506" cy="205" r="8" fill="#A997FF"/><text x="506" y="270" fill="#F3F1EA" font-size="16" font-weight="700">Agentic AI</text><text x="506" y="294" fill="#9CB5C1" font-size="12">Tools & workflows</text></g>
+ <g><circle cx="694" cy="205" r="29" fill="#17253A" stroke="#A997FF" stroke-width="3"/><circle cx="694" cy="205" r="8" fill="#A997FF"/><text x="694" y="145" fill="#F3F1EA" font-size="16" font-weight="700">RAG</text><text x="694" y="122" fill="#9CB5C1" font-size="12">Retrieval systems</text></g>
+ <g><circle cx="882" cy="205" r="29" fill="#17253A" stroke="#43D8C5" stroke-width="3"/><circle cx="882" cy="205" r="8" fill="#43D8C5"/><text x="882" y="270" fill="#F3F1EA" font-size="16" font-weight="700">Data Analytics</text><text x="882" y="294" fill="#9CB5C1" font-size="12">Insights & storytelling</text></g>
+ <g><circle cx="1070" cy="205" r="29" fill="#17253A" stroke="#A997FF" stroke-width="3"/><circle cx="1070" cy="205" r="8" fill="#A997FF"/><text x="1070" y="145" fill="#F3F1EA" font-size="16" font-weight="700">REST APIs</text><text x="1070" y="122" fill="#9CB5C1" font-size="12">Service integration</text></g>
+</g>
+<text x="600" y="355" fill="#B9A8FF" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="3">LANGCHAIN  •  LANGGRAPH  •  GEMINI API  •  CONTINUOUS LEARNING</text>
+</svg>
