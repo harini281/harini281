@@ -37,13 +37,6 @@ I’m interested in the full journey from understanding data and building machin
 > “Stay curious. Build with purpose. Keep learning.”
 
 </div>
-
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/harini281/harini281/main/assets/intelligent-systems.svg" width="100%" alt="3D-inspired intelligent systems and neural network visual"/>
-
-</div>
 ---
 
 ## 💼 Professional Experience
@@ -267,54 +260,29 @@ Read more: [Jade Times profile](https://www.jadetimes.com/profile/ravichandran-h
 ---
 ## 🎯 Current Learning Journey
 
-<div align="center">
+| AI & Intelligent Systems | Software & Data |
+|---|---|
+| Machine Learning | Data Analytics |
+| Deep Learning | REST API Development |
+| Agentic AI | AI-integrated applications |
+| Retrieval-Augmented Generation | Full-stack application development |
+| LangChain and LangGraph | Model evaluation and feature engineering |
 
-<img src="https://raw.githubusercontent.com/harini281/harini281/main/assets/learning-journey.svg" width="100%" alt="Visual map of Harini’s current learning interests"/>
-
-</div>
-
-<table>
-<tr><td width="50%" valign="top">
-
-### AI & Intelligent Systems
-- Machine Learning
-- Deep Learning
-- Agentic AI
-- Retrieval-Augmented Generation
-- LangChain and LangGraph
-
-</td><td width="50%" valign="top">
-
-### Software & Data
-- Data Analytics
-- REST API Development
-- AI-integrated applications
-- Full-stack application development
-- Model evaluation and feature engineering
-
-</td></tr>
-</table>
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub
 
 <div align="center">
 
-<a href="https://github.com/harini281"><img height="170" src="https://github-readme-stats.vercel.app/api?username=harini281&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/></a>
-<a href="https://github.com/harini281"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harini281&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/></a>
+[![Profile views](https://komarev.com/ghpvc/?username=harini281&style=flat-square&color=7C5CDB)](https://github.com/harini281)
+[![Followers](https://img.shields.io/github/followers/harini281?style=flat-square&logo=github&label=followers)](https://github.com/harini281?tab=followers)
+[![Public repositories](https://img.shields.io/badge/Public%20repositories-Explore-24292f?style=flat-square&logo=github)](https://github.com/harini281?tab=repositories)
 
-<br/>
-
-<a href="https://github.com/harini281"><img width="85%" src="https://streak-stats.demolab.com?user=harini281&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/></a>
-
-<br/>
-
-<a href="https://github.com/harini281"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harini281&theme=tokyonight" alt="GitHub profile summary"/></a>
+[Explore my repositories →](https://github.com/harini281?tab=repositories) · [View contribution activity →](https://github.com/harini281)
 
 </div>
 
-<sub>Statistics are supplied by external services and may be temporarily unavailable or refresh on a delay.</sub>
 
 ---
 
