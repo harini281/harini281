@@ -1,43 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
 <title id="title">Harini R. — AI and Software Engineering</title>
-<desc id="desc">A minimal midnight-blue profile banner with a gently animated three-dimensional orbital intelligence object.</desc>
+<desc id="desc">A dark editorial banner with a softly animated three-dimensional orbital network.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B12"/><stop offset=".58" stop-color="#11152A"/><stop offset="1" stop-color="#21183B"/></linearGradient>
- <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B9A7FF"/><stop offset=".52" stop-color="#826BFF"/><stop offset="1" stop-color="#4CE0D0"/></linearGradient>
- <radialGradient id="core"><stop stop-color="#F3F1EA" stop-opacity=".95"/><stop offset=".18" stop-color="#B8A7FF" stop-opacity=".75"/><stop offset="1" stop-color="#7764FF" stop-opacity="0"/></radialGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A99BFF" stroke-opacity=".08"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B12"/><stop offset=".6" stop-color="#11172A"/><stop offset="1" stop-color="#211A3A"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B7A5FF"/><stop offset=".55" stop-color="#806DFF"/><stop offset="1" stop-color="#58DCCB"/></linearGradient>
+ <radialGradient id="sphere"><stop stop-color="#E8E2FF" stop-opacity=".9"/><stop offset=".25" stop-color="#8C78FF" stop-opacity=".65"/><stop offset="1" stop-color="#403A86" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#B6A7FF" stroke-opacity=".055"/></pattern>
 </defs>
 <rect width="1200" height="360" rx="22" fill="url(#bg)"/><rect width="1200" height="360" rx="22" fill="url(#grid)"/>
-<path d="M0 300C250 260 370 370 620 310S980 260 1200 310" fill="none" stroke="#8D7BFF" stroke-opacity=".15"/>
-<g transform="translate(855 178)">
- <circle r="132" fill="#7966FF" opacity=".12" filter="url(#glow)"/>
- <circle r="100" fill="url(#core)" opacity=".65"/>
- <g fill="none" stroke="url(#violet)" stroke-width="1.5" opacity=".82">
-  <ellipse rx="102" ry="43"/><ellipse rx="102" ry="43" transform="rotate(60)"/><ellipse rx="102" ry="43" transform="rotate(120)"/>
-  <ellipse rx="64" ry="102"/><circle r="102" stroke-opacity=".4"/>
+<path d="M0 315C240 270 420 360 650 312S990 270 1200 315" fill="none" stroke="#8D7BFF" stroke-opacity=".13"/>
+<g transform="translate(900 180)">
+ <circle r="145" fill="#7665FF" opacity=".13" filter="url(#blur)"/>
+ <circle r="112" fill="url(#sphere)"/>
+ <g fill="none" stroke="url(#line)" stroke-width="1.5" opacity=".72">
+  <ellipse rx="118" ry="43"/>
+  <ellipse rx="118" ry="43" transform="rotate(60)"/>
+  <ellipse rx="118" ry="43" transform="rotate(120)"/>
+  <circle r="104" stroke-opacity=".35"/>
  </g>
- <g fill="#D9D1FF" stroke="#8270FF" stroke-width="2">
-  <circle cx="-90" cy="-38" r="5"/><circle cx="78" cy="-62" r="5"/><circle cx="42" cy="91" r="5"/><circle cx="-18" cy="100" r="4"/>
+ <g fill="none" stroke="#58DCCB" stroke-width="1.7" opacity=".8">
+  <path d="M-90 -48L-18 -12L82 -66L55 68L-30 92L-90 -48"/>
+  <path d="M-18 -12L-30 92M82 -66L-30 92M-90 -48L55 68"/>
  </g>
- <g fill="none" stroke="#56DCCF" stroke-width="2">
-  <path d="M-90 -38L-18 -8L78 -62L42 91L-18 100L-90 -38" opacity=".7"/>
-  <circle r="116" stroke-dasharray="2 11" opacity=".6"/>
+ <g fill="#E8E2FF" stroke="#8775FF" stroke-width="2">
+  <circle cx="-90" cy="-48" r="5"/><circle cx="-18" cy="-12" r="5"/><circle cx="82" cy="-66" r="5"/><circle cx="55" cy="68" r="5"/><circle cx="-30" cy="92" r="5"/>
  </g>
- <circle r="13" fill="#F3F1EA" opacity=".8"/><circle r="27" fill="none" stroke="#B6A8FF" stroke-opacity=".55"/>
- <g fill="none" stroke="#A99BFF" stroke-width="1.5" opacity=".8">
-  <ellipse rx="126" ry="50" transform="rotate(-24)"><animateTransform attributeName="transform" type="rotate" from="-24" to="336" dur="32s" repeatCount="indefinite"/></ellipse>
+ <circle r="15" fill="#F3F1EA" opacity=".82"/><circle r="28" fill="none" stroke="#B7A5FF" stroke-opacity=".6"/>
+ <g fill="none" stroke="#B7A5FF" stroke-width="2">
+  <ellipse rx="135" ry="54" stroke-dasharray="4 9">
+   <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="34s" repeatCount="indefinite"/>
+  </ellipse>
  </g>
  <g>
-  <circle cx="0" cy="-126" r="4" fill="#55DCCD"><animate attributeName="opacity" values=".35;1;.35" dur="2.8s" repeatCount="indefinite"/></circle>
-  <circle cx="126" cy="0" r="3" fill="#B9A7FF"><animate attributeName="opacity" values="1;.3;1" dur="3.6s" repeatCount="indefinite"/></circle>
+  <circle cx="0" cy="-135" r="4" fill="#58DCCB"><animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="135" cy="0" r="4" fill="#B7A5FF"><animate attributeName="opacity" values="1;.3;1" dur="4s" repeatCount="indefinite"/></circle>
  </g>
 </g>
-<g font-family="Inter,Arial,sans-serif">
- <text x="82" y="112" fill="#AFA1FF" font-size="15" font-weight="600" letter-spacing="5">AI / SOFTWARE ENGINEERING</text>
- <text x="76" y="190" fill="#F3F1EA" font-size="76" font-weight="800" letter-spacing="-3">HARINI R.</text>
- <path d="M82 215H550" stroke="url(#violet)" stroke-width="2"/>
- <text x="84" y="254" fill="#D2D0E2" font-size="21">Engineering intelligent ideas into practical experiences.</text>
- <text x="84" y="300" fill="#8F91A9" font-family="monospace" font-size="12" letter-spacing="2">SLIIT  ·  SRI LANKA  ·  ALWAYS LEARNING</text>
+<g font-family="Arial, sans-serif">
+ <text x="78" y="105" fill="#AFA1FF" font-size="15" font-weight="600" letter-spacing="5">AI / SOFTWARE ENGINEERING</text>
+ <text x="74" y="188" fill="#F3F1EA" font-size="78" font-weight="700" letter-spacing="-3">HARINI R.</text>
+ <path d="M80 214H565" stroke="url(#line)" stroke-width="2"/>
+ <text x="82" y="254" fill="#D8D5E7" font-size="21">Engineering intelligent ideas into practical experiences.</text>
+ <text x="82" y="300" fill="#9293A9" font-family="monospace" font-size="12" letter-spacing="2">SLIIT  ·  SRI LANKA  ·  ALWAYS LEARNING</text>
 </g>
 </svg>
