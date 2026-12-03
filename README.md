@@ -240,6 +240,33 @@ The following courses and learning credentials are listed on my LinkedIn profile
 
 ---
 
+## ✍️ Community & Writing
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Community involvement
+- **IEEE — Member** (April 2026 – December 2026)
+- **SLIIT-ITSC — Content Writer** (September 2026 – Present)
+
+</td>
+<td width="50%" valign="top">
+
+### Selected publications
+- **The Rise of AI Agents** — Jade Times, July 2026
+- **The AI Era: Are We Thinking More… or Thinking Less?** — Arivon Official, April 2026
+- **A Mind in Motion** — Arivon Official, April 2026
+- **Schema Refinement** — Medium, March 2026
+- **Understanding Sequence Diagrams in Software Engineering** — Medium, March 2026
+
+</td>
+</tr>
+</table>
+
+Read more: [Jade Times profile](https://www.jadetimes.com/profile/ravichandran-harini/profile) · [Arivon Official](https://arivon-official.blogspot.com/) · [Medium](https://medium.com/@ravichandranharini65)
+
+---
 ## 🎯 Current Learning Journey
 
 <table>
