@@ -1,58 +1,65 @@
-<div align="center">
+# Harini R.
 
-<img src="https://raw.githubusercontent.com/harini281/harini281/main/assets/harini-hero.svg" width="100%" alt="Harini R. — AI and Software Engineering"/>
+**Information Technology Undergraduate | Artificial Intelligence | Software Engineering**
 
-**Information Technology Undergraduate · SLIIT · Sri Lanka**
+Sri Lanka Institute of Information Technology (SLIIT), Sri Lanka
 
-[LinkedIn](https://www.linkedin.com/in/ravichandran-harini-601858354/) · [Email](mailto:ravichandranharini65@gmail.com) · [Repositories](https://github.com/harini281?tab=repositories)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/ravichandran-harini-601858354/) · [GitHub](https://github.com/harini281) · [Email](mailto:ravichandranharini65@gmail.com)
 
 ---
 
-## About
+## Profile
 
-I'm **Ravichandran Harini**, an Information Technology undergraduate at **SLIIT**, specializing in **Artificial Intelligence**. I’m interested in machine learning, data-driven systems and developing practical software with intelligent capabilities.
+I am an Information Technology undergraduate at SLIIT, specializing in Artificial Intelligence. My interests include machine learning, data-driven applications and software engineering. I enjoy developing practical projects and strengthening my skills through hands-on implementation.
 
-Currently, I work as a **Data Processing Associate at Soundmouse (BMI)**, focusing on structured data workflows, accuracy and quality.
+## Projects
 
-## Selected work
+### [UrbanFlow AI](https://github.com/harini281/UrbanFlow_AI)
+Urban mobility analysis using taxi-trip and zone data, including fare and ETA modelling and demand-forecasting exploration.
 
-| Project | What it explores | Stack |
-|---|---|---|
-| [UrbanFlow AI](https://github.com/harini281/UrbanFlow_AI) | Urban mobility analysis, fare and ETA modelling, and demand-forecasting exploration. | Python · Pandas · NumPy · Scikit-learn |
-| [TravelWise](https://github.com/harini281/TravelWise) | Travel platform with web and mobile clients, API backend and LangGraph-based workflows. | React · Flutter · ASP.NET Core · PostgreSQL · Python |
-| [Property Risk Intelligence](https://github.com/harini281/property-risk-intelligence) | Environmental property-risk assessment using weather, flood and air-quality data. | React · TypeScript · Spring Boot · PostgreSQL |
-| [AI-Powered Flower Classification](https://github.com/harini281/AI-Powered-Flower-Classification) | CNN image classification for five flower categories, with a Streamlit interface. | Python · TensorFlow · CNN · Streamlit |
+**Technologies:** Python, Pandas, NumPy, Scikit-learn
 
-[View all repositories →](https://github.com/harini281?tab=repositories)
+### [TravelWise](https://github.com/harini281/TravelWise)
+A travel management platform with web and mobile clients, an API backend and Python-based LangGraph workflows.
 
-## Technical toolkit
+**Technologies:** React, Flutter, ASP.NET Core, PostgreSQL, Python, LangGraph
 
-**Languages** · Python, Java, JavaScript, C
+### [Property Risk Intelligence](https://github.com/harini281/property-risk-intelligence)
+An environmental property-risk assessment project using weather, flood and air-quality data.
 
-**Development** · React, Node.js, Express.js, Flask, FastAPI, Spring Boot
+**Technologies:** React, TypeScript, Spring Boot, PostgreSQL
 
-**AI & Data** · TensorFlow, Scikit-learn, Pandas, NumPy, deep learning, feature engineering, model evaluation
+### [AI-Powered Flower Classification](https://github.com/harini281/AI-Powered-Flower-Classification)
+A convolutional neural network project that classifies flower images into five categories, with a Streamlit interface.
 
-**Generative AI** · LangChain, LangGraph, Gemini API, RAG, AI agents
+**Technologies:** Python, TensorFlow, CNN, Streamlit
 
-**Databases & Tools** · MySQL, MongoDB, PostgreSQL, SQLite, Git, GitHub, VS Code, Jupyter, Google Colab
+[View all repositories](https://github.com/harini281?tab=repositories)
 
-## Current interests
+## Technical Skills
 
-Machine Learning · Deep Learning · Agentic AI · Retrieval-Augmented Generation · Data Analytics · REST API Development
+- **Programming:** Python, Java, JavaScript, C
+- **Frameworks:** React, Node.js, Express.js, Flask, FastAPI, Spring Boot
+- **AI and Data:** TensorFlow, Scikit-learn, Pandas, NumPy, deep learning, feature engineering, model evaluation
+- **Generative AI:** LangChain, LangGraph, Gemini API, RAG, AI agents
+- **Databases:** MySQL, MongoDB, PostgreSQL, SQLite
+- **Tools:** Git, GitHub, VS Code, Jupyter, Google Colab
 
-## Connect
+## Experience
 
-I'm open to thoughtful conversations, engineering collaborations and opportunities to build useful technology.
+**Data Processing Associate — Soundmouse (BMI)**  
+*May 2026 – Present*
 
-- [LinkedIn](https://www.linkedin.com/in/ravichandran-harini-601858354/)
-- [Email](mailto:ravichandranharini65@gmail.com)
-- [GitHub](https://github.com/harini281)
+Working with structured data-processing workflows, with a focus on accuracy, consistency and data quality.
 
-<div align="center">
+## Education
 
-*Stay curious. Build with purpose. Keep learning.*
+**BSc (Hons) in Information Technology**  
+Sri Lanka Institute of Information Technology (SLIIT)  
+Specialization: Artificial Intelligence · 2024–2028
 
-</div>
+## Contact
+
+- **Email:** [ravichandranharini65@gmail.com](mailto:ravichandranharini65@gmail.com)
+- **LinkedIn:** [linkedin.com/in/ravichandran-harini-601858354](https://www.linkedin.com/in/ravichandran-harini-601858354/)
+- **GitHub:** [github.com/harini281](https://github.com/harini281)
