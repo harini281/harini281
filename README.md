@@ -1,4 +1,4 @@
-
+<a id="top"></a>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hi%20There!%20I'm%20Harini%20%F0%9F%91%8B&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI/ML%20Undergraduate%20%7C%20Aspiring%20AI%20Engineer%20%7C%20Problem%20Solver&descAlignY=58&descSize=18" alt="Harini's profile header"/>
@@ -20,15 +20,25 @@
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=harini281&label=PROFILE%20VIEWS&color=7c3aed&style=for-the-badge" alt="Profile views"/>
-
 <img src="https://img.shields.io/github/followers/harini281?label=Followers&style=for-the-badge&color=2563eb" alt="GitHub followers"/>
-
 <img src="https://img.shields.io/github/stars/harini281?label=Stars&style=for-the-badge&color=facc15" alt="GitHub stars"/>
+
+<br/><br/>
+
+### 🧭 Quick Navigation
+
+<a href="#about"><img src="https://img.shields.io/badge/👩‍💻_About-7c3aed?style=for-the-badge" alt="About"/></a>
+<a href="#experience"><img src="https://img.shields.io/badge/💼_Experience-2563eb?style=for-the-badge" alt="Experience"/></a>
+<a href="#stack"><img src="https://img.shields.io/badge/🛠️_Stack-059669?style=for-the-badge" alt="Stack"/></a>
+<a href="#projects"><img src="https://img.shields.io/badge/🚀_Projects-db2777?style=for-the-badge" alt="Projects"/></a>
+<a href="#analytics"><img src="https://img.shields.io/badge/📊_Analytics-d97706?style=for-the-badge" alt="Analytics"/></a>
+<a href="#connect"><img src="https://img.shields.io/badge/🤝_Connect-0A66C2?style=for-the-badge" alt="Connect"/></a>
 
 </div>
 
 <br/>
 
+<a id="about"></a>
 ## 👩‍💻 About Me
 
 I'm an **Information Technology undergraduate at SLIIT (Sri Lanka)** with a strong interest in Artificial Intelligence, Machine Learning, Data Science, and intelligent software development. I love turning data into insights and building systems that solve real, meaningful problems.
@@ -39,50 +49,88 @@ I'm an **Information Technology undergraduate at SLIIT (Sri Lanka)** with a stro
 - 🎯 Goal: grow into an **AI/ML-focused Software Engineer** and build practical intelligent systems
 - ⚡ Fun fact: *"A curious mind is a powerful thing."*
 
-<table>
-<tr><td>
+<div align="center">
 
 **🏷️ Problem Solver** &nbsp;•&nbsp; **🔄 Continuous Learner** &nbsp;•&nbsp; **🤝 Team Player** &nbsp;•&nbsp; **💡 Creative Thinker**
 
-</td></tr>
-</table>
+</div>
+
+<details>
+<summary><b>🤖 Why AI & Machine Learning? (click to expand)</b></summary>
 
 <br/>
 
+I enjoy discovering patterns in data and using technology to build systems that can make useful predictions, automate tasks, and assist people in solving real-world problems.
+
+</details>
+
+<details>
+<summary><b>🧠 What am I currently learning? (click to expand)</b></summary>
+
+<br/>
+
+- Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- LangChain & LangGraph
+- Machine Learning model evaluation
+- Deep Learning
+- AI-integrated applications
+- REST API development
+
+</details>
+
+<details>
+<summary><b>🚀 What do I want to build next? (click to expand)</b></summary>
+
+<br/>
+
+More intelligent applications that combine **AI + Data + APIs + Full-Stack Development**.
+
+</details>
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
+<br/>
+
+<a id="experience"></a>
 ## 💼 Current Experience
 
-<table>
-<tr>
-<td width="70%" valign="top">
+### Data Processing Associate at Soundmouse (BMI)
 
-### Data Processing Associate — Soundmouse (BMI)
+📅 **May 2026 to Present** &nbsp;|&nbsp; 📍 Sri Lanka &nbsp;|&nbsp; 🎓 SLIIT
 
-📅 **May 2026 – Present**
+<details open>
+<summary><b>What I do (click to collapse)</b></summary>
+
+<br/>
 
 - Working with structured data and data-processing workflows
 - Focusing on data accuracy, consistency and quality
 - Developing hands-on experience in professional data-handling processes
 - Applying and strengthening analytical skills alongside my studies
 
-</td>
-<td width="30%" valign="top">
+</details>
 
 > *"Consistent progress creates extraordinary results."*
 
-📍 Sri Lanka  
-🎓 SLIIT
-
-</td>
-</tr>
-</table>
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
+<a id="stack"></a>
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-### 💻 Languages
+*Click any section to open it.*
+
+</div>
+
+<details open>
+<summary><b>💻 Languages</b></summary>
+
+<br/>
+<div align="center">
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
@@ -91,9 +139,15 @@ I'm an **Information Technology undergraduate at SLIIT (Sri Lanka)** with a stro
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
 
-<br/><br/>
+</div>
 
-### ⚙️ Frameworks & Development
+</details>
+
+<details>
+<summary><b>⚙️ Frameworks & Development</b></summary>
+
+<br/>
+<div align="center">
 
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
@@ -102,9 +156,15 @@ I'm an **Information Technology undergraduate at SLIIT (Sri Lanka)** with a stro
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
 
-<br/><br/>
+</div>
 
-### 🧠 AI, Data & Machine Learning
+</details>
+
+<details>
+<summary><b>🧠 AI, Data & Machine Learning</b></summary>
+
+<br/>
+<div align="center">
 
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
@@ -115,9 +175,15 @@ I'm an **Information Technology undergraduate at SLIIT (Sri Lanka)** with a stro
 
 `Feature Engineering` • `Model Evaluation` • `Deep Learning`
 
-<br/><br/>
+</div>
 
-### 🤖 Agentic & Generative AI
+</details>
+
+<details>
+<summary><b>🤖 Agentic & Generative AI</b></summary>
+
+<br/>
+<div align="center">
 
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph"/>
@@ -125,18 +191,30 @@ I'm an **Information Technology undergraduate at SLIIT (Sri Lanka)** with a stro
 <img src="https://img.shields.io/badge/RAG-4B5563?style=for-the-badge" alt="RAG"/>
 <img src="https://img.shields.io/badge/AI_Agents-4B5563?style=for-the-badge" alt="AI Agents"/>
 
-<br/><br/>
+</div>
 
-### 🗄️ Databases
+</details>
+
+<details>
+<summary><b>🗄️ Databases</b></summary>
+
+<br/>
+<div align="center">
 
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
 
-<br/><br/>
+</div>
 
-### 🧰 Tools & Platforms
+</details>
+
+<details>
+<summary><b>🧰 Tools & Platforms</b></summary>
+
+<br/>
+<div align="center">
 
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -146,15 +224,25 @@ I'm an **Information Technology undergraduate at SLIIT (Sri Lanka)** with a stro
 
 </div>
 
+</details>
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
 <br/>
 
+<a id="projects"></a>
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="33%" valign="top">
+<div align="center">
 
-### 🚕 UrbanFlow AI
+*Click a project to see its highlights, tech and link.*
+
+</div>
+
+<details>
+<summary><b>🚕 UrbanFlow AI</b> &nbsp;•&nbsp; Urban mobility intelligence from taxi data</summary>
+
+<br/>
 
 Urban mobility intelligence platform that mines large-scale taxi data to model traffic flow and predict demand patterns.
 
@@ -167,10 +255,12 @@ Urban mobility intelligence platform that mines large-scale taxi data to model t
 
 [**🔗 View Project**](https://github.com/harini281/UrbanFlow_AI)
 
-</td>
-<td width="33%" valign="top">
+</details>
 
-### ✈️ TravelWise
+<details>
+<summary><b>✈️ TravelWise</b> &nbsp;•&nbsp; AI-enabled travel management platform</summary>
+
+<br/>
 
 AI-enabled travel management platform powered by intelligent agents that plan and manage trips end-to-end.
 
@@ -183,10 +273,12 @@ AI-enabled travel management platform powered by intelligent agents that plan an
 
 [**🔗 View Project**](https://github.com/harini281/TravelWise)
 
-</td>
-<td width="33%" valign="top">
+</details>
 
-### 🛡️ SentinelShield AI
+<details>
+<summary><b>🛡️ SentinelShield AI</b> &nbsp;•&nbsp; Real-time cybersecurity dashboard</summary>
+
+<br/>
 
 Cybersecurity monitoring dashboard that surfaces threat analytics in real time for faster response.
 
@@ -199,12 +291,12 @@ Cybersecurity monitoring dashboard that surfaces threat analytics in real time f
 
 [**🔗 View Project**](https://github.com/harini281/sentinelshield-ai)
 
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
+</details>
 
-### 🏠 Property Risk Intelligence
+<details>
+<summary><b>🏠 Property Risk Intelligence</b> &nbsp;•&nbsp; Multi-signal environmental risk scoring</summary>
+
+<br/>
 
 Environmental risk analysis system that scores properties using multiple real-world environmental data signals.
 
@@ -217,10 +309,12 @@ Environmental risk analysis system that scores properties using multiple real-wo
 
 [**🔗 View Project**](https://github.com/harini281/property-risk-intelligence)
 
-</td>
-<td width="33%" valign="top">
+</details>
 
-### 🌦️ Smart Weather Assistant
+<details>
+<summary><b>🌦️ Smart Weather Assistant</b> &nbsp;•&nbsp; Gemini-powered weather explanations</summary>
+
+<br/>
 
 AI-powered weather app that goes beyond raw forecasts with natural-language, Gemini-generated explanations.
 
@@ -233,10 +327,12 @@ AI-powered weather app that goes beyond raw forecasts with natural-language, Gem
 
 [**🔗 View Project**](https://github.com/harini281/smart-weather-travel-assistant)
 
-</td>
-<td width="33%" valign="top">
+</details>
 
-### 🌸 Flower Classification
+<details>
+<summary><b>🌸 Flower Classification</b> &nbsp;•&nbsp; CNN image classifier, 5 species</summary>
+
+<br/>
 
 CNN-based computer vision model that classifies flower images into five distinct species categories.
 
@@ -249,9 +345,7 @@ CNN-based computer vision model that classifies flower images into five distinct
 
 [**🔗 View Project**](https://github.com/harini281/AI-Powered-Flower-Classification)
 
-</td>
-</tr>
-</table>
+</details>
 
 <div align="right">
 
@@ -259,9 +353,7 @@ CNN-based computer vision model that classifies flower images into five distinct
 
 </div>
 
-<br/>
-
-## 🎯 What I'm Exploring
+### 🎯 What I'm Exploring
 
 <div align="center">
 
@@ -276,30 +368,58 @@ CNN-based computer vision model that classifies flower images into five distinct
 
 </div>
 
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
 <br/>
 
+<a id="analytics"></a>
 ## 📊 GitHub Analytics
 
+<details open>
+<summary><b>📈 Stats & Languages</b></summary>
+
+<br/>
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=harini281&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harini281&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
+</div>
+
+</details>
+
+<details>
+<summary><b>🔥 Contribution Streak & Activity Graph</b></summary>
+
 <br/>
+<div align="center">
 
 <img src="https://streak-stats.demolab.com?user=harini281&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 <br/>
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harini281&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%"/>
+
+</div>
+
+</details>
+
+<details>
+<summary><b>🗂️ Profile Summary Cards</b></summary>
+
+<br/>
+<div align="center">
+
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harini281&theme=tokyonight" alt="GitHub profile summary"/>
 
 </div>
 
+</details>
+
+<details>
+<summary><b>🏆 GitHub Achievements</b></summary>
+
 <br/>
-
-## 🏆 GitHub Achievements
-
 <div align="center">
 
 <a href="https://github.com/harini281?tab=achievements">
@@ -324,10 +444,12 @@ CNN-based computer vision model that classifies flower images into five distinct
 
 </div>
 
+</details>
+
+<details>
+<summary><b>🐍 Contribution Snake</b></summary>
+
 <br/>
-
-## 🐍 Contribution Snake
-
 <div align="center">
 
 <img
@@ -341,45 +463,13 @@ CNN-based computer vision model that classifies flower images into five distinct
 
 </div>
 
-<br/>
-
-## 💡 A Little More About Me
-
-<details>
-<summary><b>🤖 Why AI & Machine Learning?</b></summary>
-
-<br/>
-
-I enjoy discovering patterns in data and using technology to build systems that can make useful predictions, automate tasks, and assist people in solving real-world problems.
-
 </details>
 
-<details>
-<summary><b>🧠 What am I currently learning?</b></summary>
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
-- Agentic AI
-- Retrieval-Augmented Generation (RAG)
-- LangChain & LangGraph
-- Machine Learning model evaluation
-- Deep Learning
-- AI-integrated applications
-- REST API development
-
-</details>
-
-<details>
-<summary><b>🚀 What do I want to build next?</b></summary>
-
-<br/>
-
-More intelligent applications that combine **AI + Data + APIs + Full-Stack Development**.
-
-</details>
-
-<br/>
-
+<a id="connect"></a>
 ## 🤝 Let's Connect
 
 <div align="center">
@@ -399,6 +489,10 @@ More intelligent applications that combine **AI + Data + APIs + Full-Stack Devel
 <br/><br/>
 
 ### 💜 *"Exploring today, building a smarter tomorrow."*
+
+<br/>
+
+<a href="#top">⬆️ Back to top</a>
 
 <br/>
 
