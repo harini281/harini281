@@ -248,6 +248,7 @@ The following courses and learning credentials are listed on my LinkedIn profile
 
 ### Community involvement
 - **IEEE — Member** (April 2026 – December 2026)
+- **SLIIT Women in FOSS Community — Content Writer** (June 2026 – Present)
 - **SLIIT-ITSC — Content Writer** (September 2026 – Present)
 
 </td>
@@ -310,7 +311,7 @@ Read more: [Jade Times profile](https://www.jadetimes.com/profile/ravichandran-h
 
 </div>
 
-<sub>Statistics are supplied by external services and may be temporarily unavailable or refresh on a delay. No contribution-snake animation is used.</sub>
+<sub>Statistics are supplied by external services and may be temporarily unavailable or refresh on a delay.</sub>
 
 ---
 
