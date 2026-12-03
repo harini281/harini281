@@ -1,535 +1,383 @@
+<div align="center">
 
-import { useEffect, useState } from 'react'
-import {
-  Github,
-  Users,
-  BookOpen,
-  GitFork,
-  Star,
-  ExternalLink,
-  MapPin,
-  RefreshCw,
-} from 'lucide-react'
-
-const USERNAME = 'harini281'
-
-interface GitHubUser {
-  name: string | null
-  login: string
-  avatar_url: string
-  bio: string | null
-  location: string | null
-  public_repos: number
-  followers: number
-  following: number
-  html_url: string
-}
-
-interface Repository {
-  id: number
-  name: string
-  description: string | null
-  html_url: string
-  language: string | null
-  stargazers_count: number
-  forks_count: number
-  updated_at: string
-}
-
-export default function GithubActivity() {
-  const [user, setUser] = useState<GitHubUser | null>(null)
-  const [repos, setRepos] = useState<Repository[]>([])
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState(false)
-
-  async function loadGitHubData() {
-    setLoading(true)
-    setError(false)
-
-    try {
-      const [userResponse, repoResponse] = await Promise.all([
-        fetch(`https://api.github.com/users/${USERNAME}`),
-        fetch(
-          `https://api.github.com/users/${USERNAME}/repos?sort=updated&per_page=6`
-        ),
-      ])
-
-      if (!userResponse.ok || !repoResponse.ok) {
-        throw new Error('GitHub API request failed')
-      }
-
-      const userData = await userResponse.json()
-      const repoData = await repoResponse.json()
-
-      setUser(userData)
-      setRepos(repoData)
-    } catch (err) {
-      console.error(err)
-      setError(true)
-    } finally {
-      setLoading(false)
-    }
-  }
-
-  useEffect(() => {
-    loadGitHubData()
-  }, [])
-
-  return (
-    <section className="gh-dashboard">
-
-      <style>{`
-        .gh-dashboard {
-          width: 100%;
-          margin-top: 45px;
-          color: #f3f1ea;
-        }
-
-        .gh-profile {
-          padding: 28px;
-          border: 1px solid rgba(225,230,255,.12);
-          border-radius: 10px;
-          background: linear-gradient(145deg,#151b2a,#0d111b);
-        }
-
-        .gh-profile-top {
-          display: flex;
-          align-items: center;
-          gap: 22px;
-        }
-
-        .gh-avatar {
-          width: 94px;
-          height: 94px;
-          object-fit: cover;
-          border-radius: 50%;
-          border: 2px solid #a994ff;
-          box-shadow: 0 0 25px rgba(169,148,255,.18);
-        }
-
-        .gh-name {
-          font-family: 'Space Grotesk',sans-serif;
-          font-size: 26px;
-          margin: 0 0 5px;
-        }
-
-        .gh-username {
-          color: #b8aaff;
-          font-size: 13px;
-          text-decoration: none;
-        }
-
-        .gh-bio {
-          margin-top: 10px;
-          color: #9ba2b4;
-          font-size: 12px;
-          line-height: 1.7;
-        }
-
-        .gh-location {
-          margin-top: 12px;
-          color: #9ba2b4;
-          font-size: 11px;
-          display: flex;
-          align-items: center;
-          gap: 6px;
-        }
-
-        .gh-live {
-          display: inline-flex;
-          align-items: center;
-          gap: 7px;
-          color: #9bd7ad;
-          font-family: monospace;
-          font-size: 9px;
-          letter-spacing: .1em;
-          margin-bottom: 15px;
-        }
-
-        .gh-live-dot {
-          width: 7px;
-          height: 7px;
-          border-radius: 50%;
-          background: #9bd7ad;
-        }
-
-        .gh-stats {
-          display: grid;
-          grid-template-columns: repeat(4,minmax(0,1fr));
-          gap: 12px;
-          margin-top: 30px;
-        }
-
-        .gh-stat {
-          padding: 19px 12px;
-          border: 1px solid rgba(225,230,255,.1);
-          border-radius: 7px;
-          background: rgba(255,255,255,.025);
-        }
-
-        .gh-stat strong {
-          display: block;
-          color: #c6baff;
-          font-family: 'Space Grotesk',sans-serif;
-          font-size: 27px;
-          font-weight: 500;
-        }
-
-        .gh-stat span {
-          display: block;
-          margin-top: 5px;
-          color: #9ba2b4;
-          font-size: 10px;
-        }
-
-        .gh-profile-links {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 12px;
-          margin-top: 25px;
-        }
-
-        .gh-profile-links a {
-          display: inline-flex;
-          align-items: center;
-          gap: 8px;
-          padding: 11px 14px;
-          border: 1px solid rgba(225,230,255,.15);
-          border-radius: 5px;
-          color: #c6baff;
-          font-size: 11px;
-          text-decoration: none;
-        }
-
-        .gh-profile-links a:hover {
-          border-color: #a994ff;
-          background: rgba(169,148,255,.08);
-        }
-
-        .gh-repo-heading {
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          gap: 15px;
-          margin: 42px 0 20px;
-        }
-
-        .gh-repo-heading h3 {
-          font-family: 'Space Grotesk',sans-serif;
-          font-size: 21px;
-          font-weight: 500;
-        }
-
-        .gh-repo-heading span {
-          color: #a994ff;
-          font-family: monospace;
-          font-size: 9px;
-        }
-
-        .gh-repo-grid {
-          display: grid;
-          grid-template-columns: repeat(2,minmax(0,1fr));
-          gap: 13px;
-        }
-
-        .gh-repo {
-          padding: 21px;
-          border: 1px solid rgba(225,230,255,.12);
-          border-radius: 7px;
-          background: #101522;
-          transition: .25s ease;
-        }
-
-        .gh-repo:hover {
-          transform: translateY(-3px);
-          border-color: #a994ff;
-        }
-
-        .gh-repo-title {
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          gap: 10px;
-        }
-
-        .gh-repo-title h4 {
-          overflow-wrap: anywhere;
-          font-family: 'Space Grotesk',sans-serif;
-          font-size: 14px;
-          font-weight: 500;
-        }
-
-        .gh-repo p {
-          min-height: 38px;
-          margin-top: 12px;
-          color: #9ba2b4;
-          font-size: 11px;
-          line-height: 1.7;
-        }
-
-        .gh-repo-meta {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 15px;
-          margin-top: 17px;
-          color: #c6baff;
-          font-size: 10px;
-        }
-
-        .gh-repo-meta span {
-          display: inline-flex;
-          align-items: center;
-          gap: 5px;
-        }
-
-        .gh-repo-link {
-          display: inline-flex;
-          align-items: center;
-          gap: 7px;
-          margin-top: 17px;
-          color: #c6baff;
-          font-size: 10px;
-          text-decoration: none;
-        }
-
-        .gh-repo-link:hover {
-          color: white;
-        }
-
-        .gh-loading {
-          padding: 40px 10px;
-          text-align: center;
-          color: #9ba2b4;
-          font-size: 12px;
-        }
-
-        .gh-retry {
-          margin-top: 15px;
-          padding: 9px 13px;
-          border: 1px solid rgba(225,230,255,.2);
-          border-radius: 5px;
-          background: transparent;
-          color: #c6baff;
-          cursor: pointer;
-        }
-
-        .gh-footer {
-          display: flex;
-          justify-content: space-between;
-          gap: 15px;
-          margin-top: 22px;
-          padding-top: 17px;
-          border-top: 1px solid rgba(225,230,255,.1);
-          color: #687185;
-          font-family: monospace;
-          font-size: 9px;
-        }
-
-        .gh-views {
-          display: flex;
-          align-items: center;
-          gap: 9px;
-          margin-top: 22px;
-          color: #9ba2b4;
-          font-size: 11px;
-        }
-
-        .gh-views img {
-          height: 21px;
-        }
-
-        @media(max-width:650px) {
-          .gh-profile {
-            padding: 19px;
-          }
-
-          .gh-profile-top {
-            align-items: flex-start;
-            flex-direction: column;
-          }
-
-          .gh-stats {
-            grid-template-columns: repeat(2,minmax(0,1fr));
-          }
-
-          .gh-repo-grid {
-            grid-template-columns: 1fr;
-          }
-
-          .gh-repo-heading {
-            align-items: flex-start;
-            flex-direction: column;
-          }
-
-          .gh-footer {
-            flex-direction: column;
-          }
-        }
-      `}</style>
-
-      {loading && (
-        <div className="gh-loading">
-          Loading GitHub profile and repositories...
-        </div>
-      )}
-
-      {error && (
-        <div className="gh-loading">
-          Unable to load GitHub data. Please try again.
-          <br />
-          <button className="gh-retry" onClick={loadGitHubData}>
-            <RefreshCw size={13} /> Retry
-          </button>
-        </div>
-      )}
-
-      {!loading && !error && user && (
-        <>
-          <div className="gh-profile">
-
-            <div className="gh-live">
-              <span className="gh-live-dot" />
-              LIVE GITHUB PROFILE
-            </div>
-
-            <div className="gh-profile-top">
-              <img
-                className="gh-avatar"
-                src={user.avatar_url}
-                alt={`${user.login} GitHub avatar`}
-              />
-
-              <div>
-                <h3 className="gh-name">
-                  {user.name || user.login}
-                </h3>
-
-                <a
-                  className="gh-username"
-                  href={user.html_url}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  @{user.login}
-                </a>
-
-                <p className="gh-bio">
-                  {user.bio || 'AI & Software Engineering'}
-                </p>
-
-                {user.location && (
-                  <div className="gh-location">
-                    <MapPin size={13} />
-                    {user.location}
-                  </div>
-                )}
-              </div>
-            </div>
-
-            <div className="gh-stats">
-              <div className="gh-stat">
-                <strong>{user.public_repos}</strong>
-                <span>Repositories</span>
-              </div>
-
-              <div className="gh-stat">
-                <strong>{user.followers}</strong>
-                <span>Followers</span>
-              </div>
-
-              <div className="gh-stat">
-                <strong>{user.following}</strong>
-                <span>Following</span>
-              </div>
-
-              <div className="gh-stat">
-                <strong>{repos.length}</strong>
-                <span>Recently updated repos</span>
-              </div>
-            </div>
-
-            <div className="gh-views">
-              <span>PROFILE VIEWS</span>
-              <img
-                src={`https://komarev.com/ghpvc/?username=${USERNAME}&label=&color=9b87f5&style=flat`}
-                alt="Third-party profile view counter"
-              />
-            </div>
-
-            <div className="gh-profile-links">
-              <a
-                href={user.html_url}
-                target="_blank"
-                rel="noreferrer"
-              >
-                <Github size={15} />
-                View GitHub Profile
-                <ExternalLink size={12} />
-              </a>
-
-              <a
-                href={`${user.html_url}?tab=repositories`}
-                target="_blank"
-                rel="noreferrer"
-              >
-                <BookOpen size={15} />
-                All Repositories
-                <ExternalLink size={12} />
-              </a>
-            </div>
-          </div>
-
-          <div className="gh-repo-heading">
-            <h3>Recently Updated Repositories</h3>
-            <span>PUBLIC GITHUB PROJECTS</span>
-          </div>
-
-          <div className="gh-repo-grid">
-            {repos.map((repo) => (
-              <article className="gh-repo" key={repo.id}>
-                <div className="gh-repo-title">
-                  <h4>{repo.name}</h4>
-                  <Github size={15} color="#a994ff" />
-                </div>
-
-                <p>
-                  {repo.description || 'No description available.'}
-                </p>
-
-                <div className="gh-repo-meta">
-                  <span>{repo.language || 'Other'}</span>
-                  <span>
-                    <Star size={12} />
-                    {repo.stargazers_count}
-                  </span>
-                  <span>
-                    <GitFork size={12} />
-                    {repo.forks_count}
-                  </span>
-                </div>
-
-                <a
-                  className="gh-repo-link"
-                  href={repo.html_url}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Explore repository
-                  <ExternalLink size={12} />
-                </a>
-              </article>
-            ))}
-          </div>
-
-          <div className="gh-footer">
-            <span>
-              <Users size={12} />
-              PUBLIC PROFILE DATA
-            </span>
-            <span>github.com/{USERNAME}</span>
-          </div>
-        </>
-      )}
-    </section>
-  )
-}
+<a href="https://github.com/harini281">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,45:30245B,100:9B87F5&height=220&section=header&text=HARINI%20R.&fontSize=58&fontColor=F3F1EA&fontAlignY=38&desc=AI%20%2F%20SOFTWARE%20ENGINEERING&descSize=18&descColor=C6BAFF&descAlignY=60" width="100%" alt="Harini R. — AI and Software Engineering"/>
+</a>
+
+### Engineering intelligent ideas into practical experiences.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravichandran-harini-601858354/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harini281)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravichandranharini65@gmail.com)
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=harini281&label=PROFILE%20VIEWS&color=8B7CF6&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/harini281?label=FOLLOWERS&style=for-the-badge&color=6254A8&logo=github" alt="GitHub followers"/>
+<img src="https://img.shields.io/github/stars/harini281?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&label=STARS&color=9A83D6&logo=github" alt="GitHub stars"/>
+
+</div>
+
+---
+
+## 00 / PROFILE
+
+<table>
+<tr>
+<td width="64%" valign="top">
+
+## Hello, I’m Harini.
+
+I’m an **Information Technology undergraduate at SLIIT, Sri Lanka**, focused on Artificial Intelligence, Machine Learning, Data Science and software engineering.
+
+I enjoy turning data into insights and building useful applications that connect intelligent systems with practical problems.
+
+- 🔭 Building AI-powered and full-stack applications
+- 🌱 Exploring Agentic AI, RAG, LangChain and LangGraph
+- 🧠 Interested in Machine Learning, Deep Learning and Data Analytics
+- 🎯 Working towards a career in AI-focused Software Engineering
+- 💡 Guided by curiosity, experimentation and continuous learning
+
+</td>
+<td width="36%" valign="top">
+
+### QUICK PROFILE
+
+| | |
+|---|---|
+| **Name** | Harini R. |
+| **University** | SLIIT |
+| **Focus** | AI / Software Engineering |
+| **Location** | Sri Lanka |
+| **GitHub** | [@harini281](https://github.com/harini281) |
+
+> *A curious mind is a powerful thing.*
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>More about my approach</strong></summary>
+
+I like understanding how technology works beneath the surface. I learn by studying concepts, experimenting with tools, building projects and reflecting on what can be improved. My current interests bring together **AI + Data + APIs + Software Development**.
+
+</details>
+
+---
+
+## 01 / CURRENT EXPERIENCE
+
+<table>
+<tr>
+<td width="70%" valign="top">
+
+### Data Processing Associate — Soundmouse (BMI)
+
+**May 2026 – Present**
+
+- Working with structured data and data-processing workflows.
+- Focusing on data accuracy, consistency and quality.
+- Developing hands-on experience in professional data-handling processes.
+- Applying and strengthening analytical skills alongside my studies.
+
+</td>
+<td width="30%" valign="top" align="center">
+
+**PROFESSIONAL PRACTICE**
+
+`DATA` · `QUALITY` · `CONSISTENCY`
+
+📍 Sri Lanka  
+🎓 SLIIT
+
+</td>
+</tr>
+</table>
+
+---
+
+## 02 / TECHNICAL DIRECTORY
+
+<details open>
+<summary><strong>💻 Programming languages</strong></summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=python,java,js,c,html,css&theme=dark" alt="Python, Java, JavaScript, C, HTML and CSS"/>
+</details>
+
+<details open>
+<summary><strong>⚙️ Frameworks and development</strong></summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,fastapi,spring&theme=dark" alt="React, Node.js, Express, Flask, FastAPI and Spring"/>
+</details>
+
+<details open>
+<summary><strong>🧠 AI, data and machine learning</strong></summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,numpy,pandas&theme=dark" alt="TensorFlow, scikit-learn, NumPy and Pandas"/>
+<br/><br/>
+`Feature Engineering` · `Model Evaluation` · `Deep Learning`
+</details>
+
+<details open>
+<summary><strong>🤖 Generative AI and agentic systems</strong></summary>
+<br/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-263238?style=for-the-badge" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
+<img src="https://img.shields.io/badge/RAG-4B5563?style=for-the-badge" alt="RAG"/>
+<img src="https://img.shields.io/badge/AI_Agents-4B5563?style=for-the-badge" alt="AI Agents"/>
+</details>
+
+<details>
+<summary><strong>🗄️ Databases</strong></summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite&theme=dark" alt="MySQL, MongoDB, PostgreSQL and SQLite"/>
+</details>
+
+<details>
+<summary><strong>🧰 Tools and platforms</strong></summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter&theme=dark" alt="Git, GitHub, VS Code and Jupyter"/>
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"/>
+</details>
+
+---
+
+## 03 / SELECTED ENGINEERING WORK
+
+A selection of projects exploring intelligent applications, data-driven systems and software engineering.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚕 UrbanFlow AI
+
+Urban mobility intelligence project using taxi-trip and zone data to explore mobility patterns and build predictive models.
+
+**Focus areas**
+- Mobility data analysis
+- Fare and ETA modelling
+- Demand forecasting
+
+**Technologies**  
+`Python` · `Pandas` · `NumPy` · `Scikit-learn`
+
+[↗ View repository](https://github.com/harini281/UrbanFlow_AI)
+
+</td>
+<td width="50%" valign="top">
+
+### ✈️ TravelWise
+
+Travel management platform with web and mobile clients, an API backend and a Python-based agent workflow.
+
+**Focus areas**
+- Trip planning workflows
+- Budget and expense functionality
+- Specialist agent coordination
+
+**Technologies**  
+`React` · `Flutter` · `ASP.NET Core` · `PostgreSQL` · `Python` · `LangGraph`
+
+[↗ View repository](https://github.com/harini281/TravelWise)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ SentinelShield AI
+
+Cybersecurity-focused project repository. Detailed implementation information should be taken from its project documentation as it becomes available.
+
+[↗ View repository](https://github.com/harini281/sentinelshield-ai)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏠 Property Risk Intelligence
+
+Environmental property-risk assessment project combining multiple external environmental data sources with risk analysis.
+
+**Focus areas**
+- Environmental risk assessment
+- Weather and flood-related signals
+- Risk analysis and advisory workflows
+
+**Technologies**  
+`React` · `TypeScript` · `Spring Boot` · `PostgreSQL`
+
+[↗ View repository](https://github.com/harini281/property-risk-intelligence)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌦️ Smart Weather Assistant
+
+Weather application combining forecast information with AI-generated natural-language explanations.
+
+**Focus areas**
+- Weather forecast integration
+- AI-assisted explanations
+- Responsive application interface
+
+**Technologies**  
+`React` · `OpenWeather API` · `Gemini API`
+
+[↗ View repository](https://github.com/harini281/smart-weather-travel-assistant)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌸 AI-Powered Flower Classification
+
+Computer vision project using a Convolutional Neural Network to classify flower images into five categories: Rose, Sunflower, Tulip, Daisy and Dandelion.
+
+**Technologies**  
+`Python` · `TensorFlow` · `CNN` · `Streamlit`
+
+[↗ View repository](https://github.com/harini281/AI-Powered-Flower-Classification)
+
+</td>
+</tr>
+</table>
+
+<div align="right">
+
+[**Explore all repositories →**](https://github.com/harini281?tab=repositories)
+
+</div>
+
+---
+
+## 04 / WHAT I’M EXPLORING
+
+These are learning areas I am actively exploring and developing through study and practical work.
+
+<table>
+<tr>
+<td align="center" width="25%">**01**<br/><strong>Machine Learning</strong></td>
+<td align="center" width="25%">**02**<br/><strong>Deep Learning</strong></td>
+<td align="center" width="25%">**03**<br/><strong>Agentic AI</strong></td>
+<td align="center" width="25%">**04**<br/><strong>RAG</strong></td>
+</tr>
+<tr>
+<td align="center">**05**<br/><strong>LangChain</strong></td>
+<td align="center">**06**<br/><strong>LangGraph</strong></td>
+<td align="center">**07**<br/><strong>Data Analytics</strong></td>
+<td align="center">**08**<br/><strong>REST API Development</strong></td>
+</tr>
+</table>
+
+---
+
+## 05 / GITHUB ENGINEERING ACTIVITY
+
+<div align="center">
+
+### My GitHub at a glance
+
+<a href="https://github.com/harini281"><img height="175" src="https://github-readme-stats.vercel.app/api?username=harini281&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics"/></a>
+<a href="https://github.com/harini281"><img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harini281&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/></a>
+
+<br/>
+
+<a href="https://github.com/harini281"><img height="170" src="https://streak-stats.demolab.com?user=harini281&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/></a>
+
+<br/>
+
+<a href="https://github.com/harini281"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harini281&theme=tokyonight" alt="GitHub contribution and profile summary"/></a>
+
+</div>
+
+> **Data note:** These cards are generated by external statistics services. Availability and refresh timing depend on those providers; they are not manually entered portfolio statistics.
+
+---
+
+## 06 / GITHUB ACHIEVEMENTS
+
+<div align="center">
+
+[![YOLO](https://img.shields.io/badge/YOLO-Earned-8957e5?style=for-the-badge)](https://github.com/harini281?tab=achievements)
+[![Quickdraw](https://img.shields.io/badge/Quickdraw-Earned-e3a008?style=for-the-badge)](https://github.com/harini281?tab=achievements)
+[![Pull Shark](https://img.shields.io/badge/Pull%20Shark-x2-ef8f6b?style=for-the-badge)](https://github.com/harini281?tab=achievements)
+
+<br/><br/>
+
+[**View achievements on GitHub →**](https://github.com/harini281?tab=achievements)
+
+</div>
+
+---
+
+## 07 / CONTRIBUTION MAP
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/harini281/harini281/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%"/>
+
+<sub>Contribution snake image is generated by a GitHub Actions workflow in this profile repository.</sub>
+
+</div>
+
+---
+
+## 08 / A LITTLE MORE
+
+<details>
+<summary><strong>🤖 Why Artificial Intelligence and Machine Learning?</strong></summary>
+
+I enjoy discovering patterns in data and exploring how models and intelligent systems can support useful predictions, automate tasks and help solve real-world problems.
+
+</details>
+
+<details>
+<summary><strong>🧠 What am I currently learning?</strong></summary>
+
+- Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- LangChain and LangGraph
+- Machine Learning model evaluation
+- Deep Learning
+- AI-integrated applications
+- REST API development
+
+</details>
+
+<details>
+<summary><strong>🚀 What would I like to build next?</strong></summary>
+
+More useful intelligent applications that combine **AI + Data + APIs + Full-Stack Development**.
+
+</details>
+
+---
+
+## 09 / LET’S CONNECT
+
+<div align="center">
+
+### Have an interesting idea or problem to solve?
+
+I’m open to meaningful conversations, engineering collaborations and opportunities to build useful technology.
+
+<br/>
+
+[![Email](https://img.shields.io/badge/Email-ravichandranharini65%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravichandranharini65@gmail.com)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravichandran-harini-601858354/)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harini281)
+
+<br/>
+
+*“Exploring today, building a smarter tomorrow.”*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,45:30245B,100:9B87F5&height=110&section=footer" width="100%" alt="Decorative footer banner"/>
+
+**Designed with curiosity · Built with purpose · Harini R.**
+
+</div>
