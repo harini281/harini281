@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,45:243B63,100:7C5CDB&height=210&section=header&text=RAVICHANDRAN%20HARINI&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20SOFTWARE%20ENGINEERING&descAlignY=59&descSize=15" width="100%" alt="Ravichandran Harini profile banner"/>
+<img src="https://raw.githubusercontent.com/harini281/harini281/main/assets/harini-hero.svg" width="100%" alt="Harini R. — AI and Software Engineering"/>
 
 ### Curious about intelligent systems. Focused on building useful technology.
 
@@ -16,7 +16,6 @@
 <img src="https://img.shields.io/github/stars/harini281?affiliations=OWNER%2CCOLLABORATOR&label=Stars&style=flat&color=facc15&logo=github" alt="GitHub stars"/>
 
 </div>
-
 ---
 
 ## 👩‍💻 About Me
@@ -39,6 +38,12 @@ I’m interested in the full journey from understanding data and building machin
 
 </div>
 
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/harini281/harini281/main/assets/intelligent-systems.svg" width="100%" alt="3D-inspired intelligent systems and neural network visual"/>
+
+</div>
 ---
 
 ## 💼 Professional Experience
@@ -213,6 +218,12 @@ Computer-vision project using a CNN to classify flower images into five categori
 
 ## 📚 Certifications & Learning
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/harini281/harini281/main/assets/learning-credentials.svg" width="100%" alt="Learning and credentials visual banner"/>
+
+</div>
+
 The following courses and learning credentials are listed on my LinkedIn profile. This section reflects the credentials currently visible there; it does not imply additional qualifications.
 
 <table>
@@ -269,6 +280,12 @@ Read more: [Jade Times profile](https://www.jadetimes.com/profile/ravichandran-h
 
 ---
 ## 🎯 Current Learning Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/harini281/harini281/main/assets/learning-journey.svg" width="100%" alt="Visual map of Harini’s current learning interests"/>
+
+</div>
 
 <table>
 <tr><td width="50%" valign="top">
