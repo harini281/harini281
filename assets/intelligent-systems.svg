@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Intelligent systems — Harini R.</title><desc id="desc">A 3D-inspired neural network connecting data, machine learning, deep learning and generative AI.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07131A"/><stop offset=".5" stop-color="#0A1D26"/><stop offset="1" stop-color="#10152E"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#38D6C2"/><stop offset=".52" stop-color="#8B5CF6"/><stop offset="1" stop-color="#A997FF"/></linearGradient>
+ <linearGradient id="card" x2="0" y2="1"><stop stop-color="#112D36"/><stop offset="1" stop-color="#111A2B"/></linearGradient>
+ <radialGradient id="core"><stop stop-color="#A997FF" stop-opacity=".5"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#42D8C4" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1200" height="650" rx="22" fill="url(#bg)"/><rect width="1200" height="650" rx="22" fill="url(#grid)"/>
+<text x="600" y="65" fill="#F3F1EA" text-anchor="middle" font-family="Inter,Arial" font-size="36" font-weight="800" letter-spacing="5">INTELLIGENT SYSTEMS</text>
+<text x="600" y="98" fill="#65DCCB" text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="4">DATA  /  LEARNING  /  REASONING  /  APPLICATIONS</text>
+<path d="M50 120H1150" stroke="#3DD7C3" stroke-opacity=".5"/>
+<g transform="translate(600 365)">
+ <circle r="205" fill="url(#core)"/>
+ <ellipse rx="190" ry="115" fill="none" stroke="#42D8C4" stroke-opacity=".35" stroke-dasharray="3 9"/>
+ <ellipse rx="130" ry="195" fill="none" stroke="#A997FF" stroke-opacity=".3" transform="rotate(58)"/>
+ <g stroke="url(#line)" stroke-width="1.5" opacity=".75">
+  <path d="M-165 -90L-90 -130L-15 -100L60 -145L145 -80M-165 -90L-90 -30L-15 -100L60 -25L145 -80M-165 0L-90 -30L-15 35L60 -25L145 0M-165 0L-90 80L-15 35L60 95L145 0M-165 100L-90 80L-15 140L60 95L145 100"/>
+  <path d="M-90 -130L-90 -30L-90 80M-15 -100L-15 35L-15 140M60 -145L60 -25L60 95M145 -80L145 0L145 100M-165 -90L-15 140M-165 100L60 -145M-90 -130L145 100"/>
+ </g>
+ <g fill="#081A23" stroke="#4CE0CC" stroke-width="3">
+  <circle cx="-165" cy="-90" r="9"/><circle cx="-90" cy="-130" r="9"/><circle cx="-15" cy="-100" r="10"/><circle cx="60" cy="-145" r="9"/><circle cx="145" cy="-80" r="9"/>
+  <circle cx="-165" cy="0" r="9"/><circle cx="-90" cy="-30" r="10"/><circle cx="-15" cy="35" r="11"/><circle cx="60" cy="-25" r="10"/><circle cx="145" cy="0" r="9"/>
+  <circle cx="-165" cy="100" r="9"/><circle cx="-90" cy="80" r="10"/><circle cx="-15" cy="140" r="9"/><circle cx="60" cy="95" r="10"/><circle cx="145" cy="100" r="9"/>
+ </g>
+ <circle r="34" fill="#11152E" stroke="#B9A8FF" stroke-width="3"/><circle r="10" fill="#E9E2FF"/>
+</g>
+<g font-family="Inter,Arial" fill="#F3F1EA">
+ <g><rect x="45" y="165" width="255" height="125" rx="13" fill="url(#card)" stroke="#39D7C2" stroke-opacity=".7"/><path d="M60 165H280" stroke="#39D7C2" stroke-width="3"/><text x="68" y="195" fill="#61E2D0" font-family="monospace" font-size="11" letter-spacing="2">DATA LAYER</text><text x="68" y="226" font-size="20" font-weight="700">Data Analytics</text><text x="68" y="254" font-size="14" fill="#C5D7D9">Patterns · features · insights</text></g>
+ <g><rect x="900" y="165" width="255" height="125" rx="13" fill="url(#card)" stroke="#A997FF" stroke-opacity=".7"/><path d="M920 165H1135" stroke="#A997FF" stroke-width="3"/><text x="925" y="195" fill="#BBAAFF" font-family="monospace" font-size="11" letter-spacing="2">MODEL LAYER</text><text x="925" y="226" font-size="20" font-weight="700">Machine Learning</text><text x="925" y="254" font-size="14" fill="#C5D7D9">Training · evaluation · prediction</text></g>
+ <g><rect x="45" y="455" width="255" height="125" rx="13" fill="url(#card)" stroke="#39D7C2" stroke-opacity=".7"/><path d="M60 455H280" stroke="#39D7C2" stroke-width="3"/><text x="68" y="485" fill="#61E2D0" font-family="monospace" font-size="11" letter-spacing="2">APPLICATION LAYER</text><text x="68" y="516" font-size="20" font-weight="700">Software Systems</text><text x="68" y="544" font-size="14" fill="#C5D7D9">APIs · interfaces · integration</text></g>
+ <g><rect x="900" y="455" width="255" height="125" rx="13" fill="url(#card)" stroke="#A997FF" stroke-opacity=".7"/><path d="M920 455H1135" stroke="#A997FF" stroke-width="3"/><text x="925" y="485" fill="#BBAAFF" font-family="monospace" font-size="11" letter-spacing="2">INTELLIGENCE LAYER</text><text x="925" y="516" font-size="20" font-weight="700">Generative AI</text><text x="925" y="544" font-size="14" fill="#C5D7D9">RAG · agents · workflows</text></g>
+</g>
+<g fill="none" stroke="url(#line)" stroke-width="2"><path d="M300 230C370 230 375 270 420 285"/><path d="M900 230C830 230 825 270 780 285"/><path d="M300 515C370 515 375 465 420 445"/><path d="M900 515C830 515 825 465 780 445"/></g>
+<text x="600" y="620" fill="#B9A8FF" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="3">HARINI R.  •  AI / SOFTWARE ENGINEERING</text>
+</svg>
